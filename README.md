@@ -142,3 +142,5 @@ For corrections (broken links, inactive projects), open an issue or a small PR.
 ---
 
 > **Maintainer note:** This list is maintained by the team behind [Dexly](https://dexly.trade/) (Hyper Lion LTD). Dexly is listed among many copy-trading options; the goal is a genuinely useful, neutral directory of the whole category. **Not affiliated with Hyperliquid.** Suggestions and competing projects are welcome via PR.
+- [**RektCheck**](https://roastmytrade.com/) ? Read-only Hyperliquid wallet auditor to inspect any trader's 7D/30D/all-time PnL curves, win rate, fee drag, post-loss revenge trades, and open-position leverage before copying, plus free 1-wallet Telegram/Discord position alerts (no wallet connection required). Disclosure: added by the RektCheck team.
+
