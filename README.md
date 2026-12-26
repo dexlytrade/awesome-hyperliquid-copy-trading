@@ -82,6 +82,7 @@ Run-it-yourself bots that mirror a target wallet into your own account (you prov
 - [**Brobicho/HLCopy**](https://github.com/Brobicho/HLCopy) 📖🤖 — Monitors target addresses and replicates their positions.
 - [**Gajesh2007/copytrading-agent**](https://github.com/Gajesh2007/copytrading-agent) 📖🤖 — Copytrading agent built on the typed Hyperliquid SDK (TypeScript).
 - [**artiya4u/hypercopy-xyz**](https://github.com/artiya4u/hypercopy-xyz) 📖🤖 — Source for the Hypercopy browser service above.
+- [**ivanEremeev00/hypertape**](https://github.com/ivanEremeev00/hypertape) 📖🤖 — Self-hosted, trade-only agent-wallet Python copy-trading bot (dry-run default, hard per-order/daily-loss/leverage caps, 0.03% builder fee) paired with a live copyability-filtered smart-money feed ([hypertape.tgharbor.fyi](https://hypertape.tgharbor.fyi/)). Disclosure: added by the HyperTape developer.
 
 ---
 
