@@ -82,6 +82,7 @@ Run-it-yourself bots that mirror a target wallet into your own account (you prov
 - [**Brobicho/HLCopy**](https://github.com/Brobicho/HLCopy) 📖🤖 — Monitors target addresses and replicates their positions.
 - [**Gajesh2007/copytrading-agent**](https://github.com/Gajesh2007/copytrading-agent) 📖🤖 — Copytrading agent built on the typed Hyperliquid SDK (TypeScript).
 - [**artiya4u/hypercopy-xyz**](https://github.com/artiya4u/hypercopy-xyz) 📖🤖 — Source for the Hypercopy browser service above.
+- [**ivanEremeev00/hypertape**](https://github.com/ivanEremeev00/hypertape) 📖🤖 — Self-hosted, trade-only agent-wallet Python copy-trading bot (dry-run default, hard per-order/daily-loss/leverage caps, 0.03% builder fee) paired with a live copyability-filtered smart-money feed ([hypertape.tgharbor.fyi](https://hypertape.tgharbor.fyi/)). Disclosure: added by the HyperTape developer.
 
 ---
 
@@ -98,7 +99,6 @@ Tools to research a trader or vault **before** you follow — the "verify" half 
 - [**Hyperliquid Discipline Report**](https://tradecopilot.app/hyperliquid-discipline-report) — Check a trader's habits before you copy them: revenge trading, sizing up after losses, letting losers run, overtrading and fee drag, measured from the wallet's public perp fills. Read-only; free account required.
 - [**PerpGuard**](https://perpguard.com/) — Trims a leveraged Hyperliquid position before liquidation, including positions opened by a copy bot, through a trade-only agent wallet that can't withdraw. Disclosure: added by the PerpGuard team.
 - [**LabelYX**](https://labelyx.xyz/) — Free, read-only wallet research: PnL against net deposits, win rate, open positions with liquidation distance, and a money-flow graph of where a trader's funds came from, plus a trader leaderboard and vault pages. Disclosure: added by the LabelYX developer.
-- [**HyperTape**](https://ivaneremeev00.github.io/hypertape/) — Read-only Hyperliquid smart-money wallet tracker, liquidation distance radar, custom Telegram watchlists, and browser/CLI wallet inspector (no wallet connection required). Disclosure: added by the HyperTape developer.
 
 ---
 
